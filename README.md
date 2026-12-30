@@ -414,13 +414,7 @@ How to work with agents on a real project: the rules repeated in every thread, t
 
 ## Repository
 
-GitHub: `https://github.com/MengTo/Skills`
-
-Push updates:
-```bash
-cd /Users/mengto/clawd/@MengTo/Skills
-git push origin main
-```
+GitHub: `https://github.com/novaBT-labs/Agent-Skills`
 
 ---
 
